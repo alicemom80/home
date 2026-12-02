@@ -1,5 +1,5 @@
 // 한 번 열면 인터넷 없이도 열리도록 파일을 저장해 두는 서비스 워커
-const CACHE = 'me-and-home-v16';
+const CACHE = 'me-and-home-v17';
 const CACHE_PREFIX = 'me-and-home-';   // 이 앱의 캐시만 정리한다 (같은 기기의 다른 앱 캐시는 건드리지 않는다)
 const FILES = [
   './', 'index.html', 'manifest.json', 'css/style.css', 'fonts/Jua.woff2', 'libs/confetti.js',
@@ -13,7 +13,7 @@ const FILES = [
   'images/broom.webp', 'images/bubbles.webp', 'images/bucket.webp', 'images/camera.webp', 'images/chair.webp', 'images/cold.webp',
   'images/computer.webp', 'images/confetti.webp', 'images/cool.webp', 'images/crayon.webp', 'images/crying.webp', 'images/cup.webp',
   'images/dizzy.webp', 'images/door.webp', 'images/drum.webp', 'images/duck.webp', 'images/ear.webp', 'images/eight.webp',
-  'images/eightoclock.webp', 'images/elephant.webp', 'images/excited.webp', 'images/eye.webp', 'images/finger.webp', 'images/fist.webp',
+  'images/eightoclock.webp', 'images/elephant.webp', 'images/rabbit-sleepy.webp', 'images/excited.webp', 'images/eye.webp', 'images/finger.webp', 'images/fist.webp',
   'images/five.webp', 'images/fiveoclock.webp', 'images/foot.webp', 'images/footprints.webp', 'images/four.webp', 'images/fouroclock.webp',
   'images/gift.webp', 'images/girl.webp', 'images/guitar.webp', 'images/hand.webp', 'images/happy.webp', 'images/headphones.webp',
   'images/heart.webp', 'images/hockey.webp', 'images/hot.webp', 'images/joystick.webp', 'images/key.webp', 'images/leg.webp',
